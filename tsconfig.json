@@ -1,0 +1,18 @@
+{
+  // Type-checking only (nothing is emitted): Node runs the TypeScript as is (types stripped), Vite bundles the
+  // windows. Hence erasable syntax only, and imports written with their .ts extension.
+  "compilerOptions": {
+    "target": "es2024",
+    "module": "nodenext",
+    "moduleResolution": "nodenext",
+    "lib": ["es2024", "dom", "dom.iterable", "dom.asynciterable"],
+    "types": ["node"],
+    "strict": true,
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
+    "skipLibCheck": true
+  },
+  "include": ["app", "src", "tools", "tests", "vite.config.ts"]
+}

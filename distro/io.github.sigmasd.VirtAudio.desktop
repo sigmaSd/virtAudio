@@ -1,9 +1,9 @@
 [Desktop Entry]
 Type=Application
 Name=VirtAudio
-Comment=Create virtual microphones from browser audio
+Comment=Use your phone as a microphone
 Exec=virtaudio
 Icon=io.github.sigmasd.VirtAudio
 Terminal=false
-Categories=Audio;AudioVideo;Utility;
-Keywords=audio;microphone;virtual;streaming;
+Categories=AudioVideo;Audio;
+Keywords=audio;microphone;mic;phone;virtual;streaming;

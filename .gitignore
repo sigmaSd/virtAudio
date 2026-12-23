@@ -1,3 +1,7 @@
-distro/.flatpak-builder
-distro/build-dir
-src/node_modules
+app/ui/dist/
+.claude/worktrees/
+dist/
+.env
+node_modules/
+.vitest/
+.flatpak-builder/

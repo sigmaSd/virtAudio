@@ -2,36 +2,56 @@
 <component type="desktop-application">
   <id>io.github.sigmasd.VirtAudio</id>
   <name>VirtAudio</name>
-  <developer_name>Bedis Nbiba</developer_name>
-  <summary>Create virtual microphones from browser audio</summary>
+  <developer id="io.github.sigmasd">
+    <name>Bedis Nbiba</name>
+  </developer>
+  <summary>Use your phone as a microphone</summary>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>MIT</project_license>
 
   <description>
     <p>
-      VirtAudio allows you to create virtual microphones from browser audio sources.
-      It enables you to capture and route audio from web browsers to other applications
-      through virtual microphone devices.
+      VirtAudio turns your phone into a microphone for your computer, over your own Wi-Fi. Scan the code with the
+      phone's camera, tap the button, and choose the new microphone in any app. There is nothing to install on the phone.
     </p>
+    <ul>
+      <li>Several phones at once, each its own microphone</li>
+      <li>Encrypted, and only a phone that scanned your code can connect</li>
+      <li>Listen to any of them on the computer</li>
+    </ul>
   </description>
 
   <launchable type="desktop-id">io.github.sigmasd.VirtAudio.desktop</launchable>
 
   <screenshots>
     <screenshot type="default">
-      <caption>Main window of VirtAudio</caption>
-      <image>https://raw.githubusercontent.com/sigmaSd/virtAudio/refs/heads/master/distro/demo.png</image>
+      <caption>Scan the code with your phone</caption>
+      <image>https://raw.githubusercontent.com/sigmaSd/virtAudio/0.1.0/docs/screenshots/window.png</image>
+    </screenshot>
+    <screenshot>
+      <caption>The page on the phone</caption>
+      <image>https://raw.githubusercontent.com/sigmaSd/virtAudio/0.1.0/docs/screenshots/phone.png</image>
     </screenshot>
   </screenshots>
 
-  <url type="homepage">https://github.com/sigmasd/virtaudio</url>
-  <url type="bugtracker">https://github.com/sigmasd/virtaudio/issues</url>
+  <url type="homepage">https://github.com/sigmaSd/virtAudio</url>
+  <url type="bugtracker">https://github.com/sigmaSd/virtAudio/issues</url>
 
   <provides>
     <binary>virtaudio</binary>
   </provides>
 
   <releases>
+    <release version="0.1.0" date="2026-12-23">
+      <description>
+        <p>Rebuilt, with a new window and phone page.</p>
+        <ul>
+          <li>The phone's browser allows the microphone without changing its settings: the connection is now encrypted</li>
+          <li>Only a phone that scanned the code can connect; "New Code" disconnects them all</li>
+          <li>The phone reconnects by itself, and its screen stays on while it streams</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.0.9" date="2025-02-16">
       <description>
         <p>Initial release of VirtAudio</p>

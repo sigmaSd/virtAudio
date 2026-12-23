@@ -1,0 +1,43 @@
+# pnpm's settings for this project (supply-chain safety):
+# - a version published less than 3 days ago is not installed (time for a bad release to be caught);
+# - dependencies' install scripts don't run unless allowed here — none is needed.
+minimumReleaseAge: 4320
+allowBuilds:
+  koffi: false # compiles itself only where it has no ready-made binary; it has one for every Linux we ship to
+
+# Vite+ bundles Vite and Vitest: packages asking for them get those same copies (vp toolchain lists them)
+overrides:
+  vite@*: "catalog:"
+  vitest@*: "catalog:"
+catalog:
+  vite: npm:@voidzero-dev/vite-plus-core@8.4.4001
+  vite-plus: 1.11.1
+  vitest: 5.1.2 # the one vite-plus bundles
+peerDependencyRules:
+  allowAny:
+    - vite
+  allowedVersions:
+    vite: "*"
+minimumReleaseAgeExclude:
+  - "@jsr/sigmasd__gtk" # our own (github.com/sigmaSd/jsGTK), and what it uses
+  - "@jsr/sigmasd__qrpng"
+  - "@jsr/sigma__deno-compat"
+  - vite-plus
+  - "@voidzero-dev/*"
+  - oxlint
+  - "@oxlint/*"
+  - oxlint-tsgolint
+  - "@oxlint-tsgolint/*"
+  - oxfmt
+  - "@oxfmt/*"
+  - vitest
+  - "@vitest/*"
+
+updateConfig:
+  ignoreDependencies:
+    # Node 24: what runs the app (the Flatpak ships it), the tools and the tests
+    - "@types/node"
+    # Vite+ and the Vite and Vitest it bundles move together, with `vp migrate`
+    - vite-plus
+    - vite
+    - vitest

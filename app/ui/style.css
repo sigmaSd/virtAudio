@@ -1,0 +1,151 @@
+:root {
+  --bg: #fafafb;
+  --panel: #ffffff;
+  --text: #1d2330;
+  --muted: #626977;
+  --line: #d9dce2;
+  --accent: #1c71d8;
+  --on-accent: #ffffff;
+  --live: #c01c28;
+  color-scheme: light dark;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #1d1d20;
+    --panel: #2b2b30;
+    --text: #f2f2f4;
+    --muted: #a5a7af;
+    --line: #45464d;
+    --accent: #62a0ea;
+    --on-accent: #10151d;
+    --live: #ff7b63;
+  }
+}
+[hidden] {
+  display: none !important;
+}
+* {
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  margin: 0;
+}
+body {
+  background: var(--bg);
+  color: var(--text);
+  font:
+    17px/1.45 system-ui,
+    sans-serif;
+}
+main {
+  min-height: 100%;
+  max-width: 420px;
+  margin: 0 auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+  text-align: center;
+}
+h1 {
+  margin: 0;
+  font-size: 20px;
+}
+p {
+  margin: 0;
+}
+form,
+section {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+}
+input,
+select,
+.main {
+  width: 100%;
+  min-height: 48px;
+  padding: 10px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--panel);
+  color: inherit;
+  font: inherit;
+}
+input {
+  text-align: center;
+  letter-spacing: 0.06em;
+}
+.main {
+  border: 0;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-weight: 600;
+}
+#mic {
+  width: 168px;
+  height: 168px;
+  border: 0;
+  border-radius: 50%;
+  background: var(--accent);
+  color: var(--on-accent);
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+#mic svg {
+  width: 76px;
+  height: 76px;
+  fill: currentColor;
+  stroke: currentColor;
+  stroke-width: 0;
+}
+#mic[aria-pressed="true"] {
+  background: var(--live);
+}
+#mic:disabled {
+  opacity: 0.6;
+}
+:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 3px;
+}
+#action {
+  font-size: 20px;
+  font-weight: 600;
+}
+#meter {
+  width: 168px;
+  height: 6px;
+  border-radius: 3px;
+  background: var(--line);
+  overflow: hidden;
+}
+#meter i {
+  display: block;
+  height: 100%;
+  background: var(--live);
+  transform: scaleX(0);
+  transform-origin: left;
+}
+#choose {
+  width: 100%;
+  color: var(--muted);
+  text-align: start;
+}
+#choose select {
+  margin-top: 6px;
+  color: var(--text);
+}
+#status {
+  min-height: 3em;
+  color: var(--muted);
+}
+#status.bad {
+  color: var(--live);
+}

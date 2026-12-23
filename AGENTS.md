@@ -1,0 +1,4 @@
+- Don't format code (no `vp check --fix`, no `vp fmt`): the pre-commit hook does it. Check with `vp lint` and `vp test`.
+- Heavy commands (`vp lint`, packaging) run memory-capped: `systemd-run --user --scope --quiet -p MemoryMax=3G -p MemorySwapMax=0 <cmd>`. Temporary files go in `~/dev/tmp`, never `/tmp`.
+- Nothing a device sends is read, and no microphone made, before its code is checked (src/server.ts). Never send Strict-Transport-Security: the user could no longer get past the warning about our own certificate.
+- What GTK's callbacks do goes through `soon` (app/window.ts says why: a koffi bug).
