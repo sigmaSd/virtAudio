@@ -7,7 +7,7 @@ the new microphone in any app. There is nothing to install on the phone: it is a
   <img width='240' alt='Download on Flathub' src='https://dl.flathub.org/assets/badges/flathub-badge-i-en.png'/>
 </a>
 
-<img src="docs/screenshots/window.png" width="400" alt="VirtAudio's window: the QR code, the address and the code"> <img src="docs/screenshots/phone.png" width="300" alt="The page on the phone, streaming">
+<img src="docs/screenshots/window.png" width="280" alt="VirtAudio's window: the QR code, the address and the code"> <img src="docs/screenshots/phone.png" width="240" alt="The page on the phone, streaming">
 
 - Several phones at once, each its own microphone (`VirtualMic1`, `VirtualMic2`…)
 - Encrypted, and only a phone that scanned your code can connect; "New Code" disconnects them all
